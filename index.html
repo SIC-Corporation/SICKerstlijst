@@ -636,6 +636,7 @@
         <div id="wishlistItemsContainer" class="space-y-3">
           <!-- Dynamisch gevuld -->
         </div>
+
       </section>
 
       <!-- TAB 2: DEELCODE -->
@@ -938,6 +939,7 @@
             Opslaan
           </button>
         </div>
+
       </form>
     </div>
   </div>
@@ -1688,6 +1690,11 @@
         dragHandle.setAttribute('aria-valuenow', state.worldHidden ? '100' : '0');
       }
       document.body.classList.toggle('world-locked', state.worldHidden);
+
+
+
+
+
     }
 
     function renderHeaderAndSync() {
@@ -1752,6 +1759,24 @@
       });
     }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     function renderBudget() {
       const totalSpent = state.items.reduce((acc, it) => acc + (Number(it.price) || 0), 0);
       const checkedSpent = state.items
@@ -1774,6 +1799,7 @@
       if (barEl) barEl.style.width = `${pct}%`;
       if (sliderEl && document.activeElement !== sliderEl) {
         sliderEl.value = String(target);
+
       }
 
       document.querySelectorAll('.budget-preset-btn').forEach((btn) => {
@@ -1786,6 +1812,7 @@
       const row = document.getElementById('categoryFilterRow');
       if (!row) return;
       row.innerHTML = '';
+
 
       CATEGORIES.forEach((cat) => {
         const btn = document.createElement('button');
@@ -2406,6 +2433,17 @@
         });
       }
 
+
+
+
+
+
+
+
+
+
+
+
       document.getElementById('exportJsonBtn')?.addEventListener('click', gwExportJson);
       document.getElementById('importJsonBtn')?.addEventListener('click', () => {
         document.getElementById('importJsonInput')?.click();
@@ -2774,6 +2812,10 @@
         setInterval(gwPollSharedState, 6000);
       }
     });
+
+
+
+
   </script>
 </body>
 </html>
